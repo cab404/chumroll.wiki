@@ -1,1 +1,1 @@
-Welcome to the chumroll wiki!
+* [Simple how-to](https://github.com/cab404/chumroll/wiki/Simple-how-to)

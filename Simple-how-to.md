@@ -118,4 +118,4 @@ adapter.add(new Cat())
 /* ... */
 ```
 
-It is needed because number of data types is fixed inside of listview on the moment of setting adapter, and won't change until you unplug and replug adapter to it. 
+It is needed because number of data types is fixed inside of listview at the moment of setting adapter, and won't change until you unplug and replug adapter to it. 

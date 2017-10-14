@@ -1,5 +1,5 @@
 To use chumroll adapter you will need to create ViewConverters.  
-Those things should grab data type of your choice (by design it's to be used with POJO's, yet nobody cares) and create a view for it - almost like in BaseAdapter, yet with several differences.  
+Those things should grab data type of your choice and create a view for it - almost like in BaseAdapter, yet with several differences.  
 It doesn't manage data, unless you want it to. All the data is held in ChumrollAdapter.  
 It won't throw any nulls or views of different types at you, only views you created inside of it.  
 
